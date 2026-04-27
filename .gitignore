@@ -1,0 +1,8 @@
+# OS
+.DS_Store
+
+# skill-config local state (per-spec: project layer must be gitignored)
+.agents/skill_config.json
+
+# atomic-write temp files
+*.tmp.*
