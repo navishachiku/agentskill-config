@@ -1,13 +1,19 @@
 # agentskill-config — Universal Config Base for Agent Skills
 
-## What it does
+[English](./README.md) | [繁體中文](./docs/zh-tc.md) | [简体中文](./docs/zh-sc.md) | [日本語](./docs/jp.md) | [Español](./docs/es.md) | [한국어](./docs/ko.md) | [Português](./docs/pt.md)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+![Node.js](https://img.shields.io/badge/node-%3E%3D14-brightgreen?logo=node.js&logoColor=white)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-blue)](https://agentskills.io)
+
+## ✨ What it does
 
 - Once installed, consumer skills only need a simple declaration in their SKILL.md to gain config support
 - Global and project-scoped design, flexible to fit any skill's needs
 - Automatically uses the skill name as the config key to avoid conflicts; also supports a shared `_shared` key mechanism
 - Built on the standard [Agent Skills](https://agentskills.io) spec, compatible with all major AI frameworks
 
-## How to Use
+## 🚀 How to Use
 
 This skill is not triggered directly. It is loaded by other skills that declare a config section when they run.
 
@@ -25,7 +31,7 @@ Read/write rules are provided by `agentskill-config` — MUST load this skill be
 
 Just a few lines to give any skill unified preference config read/write capability.
 
-## Architecture
+## 🏗️ Architecture
 
 ```
 agentskill-config/
@@ -97,7 +103,7 @@ The first non-null value is used; returns an empty string if none found.
 - No custom scope names (only `global` / `project` are allowed)
 - No custom section names (only `## Skill Config` is allowed)
 
-## Cross-Platform & Dependencies
+## 🌐 Cross-Platform & Dependencies
 
 - `node` (already required by the vercel-labs/skills CLI — no new dependencies)
 - Cross-platform: a single Node.js implementation covers macOS / Linux / Windows (including native PowerShell, Git Bash, and WSL)
