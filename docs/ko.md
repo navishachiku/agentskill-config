@@ -20,7 +20,7 @@
 ````markdown
 ## Skill Config
 
-읽기/쓰기 규칙은 `agentskill-config`가 제공합니다——이 테이블의 키를 처리하기 전에 반드시 해당 Skill을 로드해야 합니다.
+**MUST** `agentskill-config` 스킬의 CLI를 사용한 다음, 아래 표를 읽어 환경설정 파라미터를 처리해야 합니다.
 
 | 키 | 의미 | Scope |
 |---|---|---|

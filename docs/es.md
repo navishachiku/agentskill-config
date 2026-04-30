@@ -20,7 +20,7 @@ Añade el siguiente bloque al SKILL.md de la skill destino (recomendado antes de
 ````markdown
 ## Skill Config
 
-Las reglas de lectura/escritura son proporcionadas por `agentskill-config` — se DEBE cargar esta skill antes de procesar cualquier clave de esta tabla.
+**DEBE** usar el CLI de la skill `agentskill-config` y luego leer la tabla a continuación para procesar los parámetros de preferencia.
 
 | Clave | Significado | Scope |
 |---|---|---|

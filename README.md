@@ -22,7 +22,7 @@ Add the following block to the target skill's SKILL.md (recommended before the e
 ````markdown
 ## Skill Config
 
-Read/write rules are provided by `agentskill-config` — MUST load this skill before processing any key in this table.
+**MUST** use the `agentskill-config` skill's CLI, then read the table below to handle preference parameters.
 
 | Key | Meaning | Scope |
 |---|---|---|

@@ -20,7 +20,7 @@
 ````markdown
 ## Skill Config
 
-読み書きルールは `agentskill-config` が提供します——このテーブルのキーを処理する前に必ず該当 Skill を読み込んでください。
+**MUST** `agentskill-config` Skill の CLI を使用し、下記の表を読んで設定パラメータを処理してください。
 
 | キー | 意味 | Scope |
 |---|---|---|

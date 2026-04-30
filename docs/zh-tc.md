@@ -20,7 +20,7 @@
 ````markdown
 ## Skill Config
 
-讀寫規則由 `agentskill-config` 提供——處理本表格的鍵時 MUST 先載入該 Skill。
+**MUST** 使用 `agentskill-config` 技能的 CLI 用法，再讀下方表格進行偏好參數的處理。
 
 | 鍵 | 語意 | Scope |
 |---|---|---|
